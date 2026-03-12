@@ -1,0 +1,18 @@
+{
+  "name": "SecurePrints",
+  "short_name": "SecurePrints",
+  "description": "Secure printing with self-destructing links.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F2F2F7",
+  "theme_color": "#2563EB",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://res.cloudinary.com/dlpskz98w/image/upload/v1773138794/newlogobg_a8hups.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
